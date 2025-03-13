@@ -1,4 +1,4 @@
-# git flow
+# Git Flow
 
 ## overview
 
