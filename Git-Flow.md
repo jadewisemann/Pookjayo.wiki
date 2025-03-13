@@ -80,7 +80,7 @@ gitGraph
         - `style/lint-fixes`
     - 성능 개선: `perf/`
         - `perf/optimize-database`
-- - release는 운용 안함
+- release는 운용 안함
 
 ## 브랜치 네이밍 규칙
 
